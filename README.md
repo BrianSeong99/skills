@@ -15,15 +15,15 @@ The focus is methodology: reusable ways of thinking, not personal workflows.
 **Claude Code (plugin marketplace)**
 
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add BrianSeong99/skills
 /plugin install thinking-skills@open-thinking-skills
 ```
 
 **Claude Code (manual)**
 
 ```bash
-git clone https://github.com/<owner>/<repo>.git
-cp -r <repo>/skills/problem-essence ~/.claude/skills/
+git clone https://github.com/BrianSeong99/skills.git
+cp -r skills/skills/problem-essence ~/.claude/skills/
 ```
 
 **Claude apps**: download `problem-essence.skill` from the [Releases](../../releases) page (or run `scripts/package.sh`) and upload it under Settings → Capabilities → Skills.
