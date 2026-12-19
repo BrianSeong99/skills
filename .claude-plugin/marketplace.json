@@ -1,0 +1,21 @@
+{
+  "name": "open-thinking-skills",
+  "owner": {
+    "name": "maintainers"
+  },
+  "metadata": {
+    "description": "General-purpose methodology skills for thinking clearly with AI agents",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "thinking-skills",
+      "description": "Skills for getting to the essence of problems and reasoning clearly",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/problem-essence"
+      ]
+    }
+  ]
+}

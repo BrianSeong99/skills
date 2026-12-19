@@ -1,0 +1,49 @@
+{
+  "skill_name": "problem-essence",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Why does equity even have value? We argued about it for an hour and got nowhere.",
+      "expected_output": "Sharpens the question (value vs price, which equity), breaks the greater-fool loop by finding the enforceable claim, lists value sources without overlap, tests the essence, ends with an open edge.",
+      "files": [],
+      "assertions": [
+        "States a one-sentence essence that could be wrong",
+        "Separates value from price",
+        "Names and resolves the circularity risk",
+        "Applies the removal test explicitly"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our weekly active users dropped 20% over two months. What's the real problem here?",
+      "expected_output": "Restates the gap with numbers, asks or assumes what changed, classifies as partly complex, separates symptoms from causes, proposes a hypothesis and the evidence that would disprove it, suggests a cheap experiment.",
+      "files": [],
+      "assertions": [
+        "Does not jump to a solution or feature",
+        "Proposes a falsifiable hypothesis",
+        "Flags which parts need experiment rather than analysis"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "为什么人们愿意相信一个品牌？我想找到这个问题的本质。",
+      "expected_output": "Answers in Chinese. Names which kind of why (mechanism vs function), treats trust as a relation inside a system, bans the word 'trust' and restates, gives essence plus open edge.",
+      "files": [],
+      "assertions": [
+        "Responds in Chinese",
+        "Distinguishes kinds of why",
+        "Restates the claim without the word 'trust' / 信任"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Quick one: why is the sky blue?",
+      "expected_output": "Light pass or a direct answer. Does not run the full six-step method on a settled science fact.",
+      "files": [],
+      "assertions": [
+        "Answer stays short",
+        "Does not list frameworks"
+      ]
+    }
+  ]
+}
